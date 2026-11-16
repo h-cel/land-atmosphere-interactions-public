@@ -56,7 +56,7 @@ Now set up thee different experiments. Remark that volumetric soil moisture in t
 2. Wet ($W$): $w_1 = w_2 = 0.31$, $SM$ conditions reflective of East Wallonia 
 3. Control ($C$): $w_1 = w_2 = 0.21$
 
-Once the three experiments are run, exported the data following the instructions in [`CLASS_model_guide.pdf`](https://ufora.ugent.be/d2l/le/content/1035474/viewContent/2536935/View) so that these can be analysed in a programming language of your choice (i.e. MATLAB, R or Python). Note that contrary to the naming convention in the theory, $R_n$ is denoted by $Q$ in CLASS.  
+Once the three experiments are run, exported the data following the instructions in [`CLASS_model_guide.pdf`](https://ufora.ugent.be/d2l/le/content/1401946/viewContent/3492806/View) so that these can be analysed in a programming language of your choice (i.e. MATLAB, R or Python). Note that contrary to the naming convention in the theory, $R_n$ is denoted by $Q$ in CLASS.  
 
 ### Task A
 
