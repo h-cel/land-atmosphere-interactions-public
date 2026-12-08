@@ -232,7 +232,7 @@ After investigating the effect of SM (see @sec-pract_2_problem_1 and @sec-pract_
 
 ### Task A
 
-To set up a model simulation reflecting the East Wallonia conditions, clone the $BT$ experiment, give it a new name ($EW$) and modify $w_1$ and $w_2$ in the `Adv. surf` tab to 0.31 (as defined in @tbl-surface_conditions). After simulation, calculate the daily $EF$ (as done in @sec-daily_EF). Next, add this point on the $EF$-$SM$ diagram created in @sec-pract_2_problem_1 and mark it in a way that differentiates as the point valid for $EW$. Does the forest covert shift the coupling relationship up (i.e. higher $EF$ for the same $SM$) or down?
+To set up a model simulation reflecting the East Wallonia conditions, clone the $BT$ experiment, give it a new name ($EW$) and modify $w_1$ and $w_2$ in the `Surface` tab to 0.31 (as defined in @tbl-surface_conditions). After simulation, calculate the daily $EF$ (as done in @sec-daily_EF). Next, add this point on the $EF$-$SM$ diagram created in @sec-pract_2_problem_1 and mark it in a way that differentiates as the point valid for $EW$. Does the forest covert shift the coupling relationship up (i.e. higher $EF$ for the same $SM$) or down?
 
 ### Task B
 Complete @tbl-results and summarize the effect of different land surface conditions over the country (West Flanders versus East Wallonia) on partitioning of the surface energy into heat and moisture fluxes. Additionally, discuss the potential implications for the ABL temperature and the likelihood of heatwave development in the two regions 
