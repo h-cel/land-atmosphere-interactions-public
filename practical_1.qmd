@@ -74,7 +74,7 @@ with $\text{E}[\psi] = \overline{\psi}$ the averaged value and $\psi'$ the rando
 
 $$
 \begin{split}
-\text{cov} [w \psi] = E[(w - \text{E}[w])(\psi - \text{E}[\psi])]  \\
+\text{cov} [w, \psi] = E[(w - \text{E}[w])(\psi - \text{E}[\psi])]  \\
 = E[w'\psi'] = \overline{w'\psi'}
 \end{split}
 $$
